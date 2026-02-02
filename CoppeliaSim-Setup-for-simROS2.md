@@ -7,3 +7,10 @@ To know where the `usrset.txt` is, you can type in the Lua commander the followi
 ```shell
 sim.getStringParam(sim.stringparam_usersettingsdir)
 ```
+
+Create a virtual environment
+
+```shell
+cd ~
+python3 -m venv coppeliasim_venv
+```
