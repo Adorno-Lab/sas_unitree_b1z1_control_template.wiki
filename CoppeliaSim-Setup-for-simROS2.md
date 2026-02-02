@@ -3,4 +3,7 @@ Welcome to the sas_unitree_b1z1_control_template wiki!
 
 
 To know where the `usrset.txt` is, you can type in the Lua commander the following:
+
+```shell
 sim.getStringParam(sim.stringparam_usersettingsdir)
+```
