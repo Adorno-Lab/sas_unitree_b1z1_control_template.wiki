@@ -20,3 +20,10 @@ Activate the venv
 cd ~
 source coppeliasim_venv/bin/activate
 ```
+
+Install dependencies
+
+```shell
+cd ~ /coppeliasim_venv/bin
+python3 -m pip install pyzmq cbor2 dqrobotics
+```
