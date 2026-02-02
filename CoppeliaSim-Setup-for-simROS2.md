@@ -8,6 +8,14 @@ To know where the `usrset.txt` is, you can type in the Lua commander the followi
 sim.getStringParam(sim.stringparam_usersettingsdir)
 ```
 
+```shell
+vim .CoppeliaSim/usrset.txt 
+```
+
+```python3
+defaultPython = /home/juanjqo/coppeliasim_venv/bin/python3 // e.g. c:/Python38/python.exe
+```
+
 Create a virtual environment
 
 ```shell
