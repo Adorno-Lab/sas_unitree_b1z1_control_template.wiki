@@ -14,3 +14,9 @@ Create a virtual environment
 cd ~
 python3 -m venv coppeliasim_venv
 ```
+
+Activate the venv
+```shell
+cd ~
+source coppeliasim_venv/bin/activate
+```
