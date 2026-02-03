@@ -74,3 +74,70 @@ From non-threaded Python child script, sysCall_actuation, sim time: 0.000
 From non-threaded Python child script, sysCall_sensing, sim time: 0.000
 From non-threaded Python child script, sysCall_actuation, sim time: 0.050
 ```
+
+
+### Minimal Example using rclpy
+
+```python
+import rclpy
+from rclpy.node import Node
+
+class PrintForever(Node):
+    """A ROS2 Node that prints to the console periodically."""
+
+    def __init__(self):
+        super().__init__('print_forever')
+        timer_period: float = 0.5
+        self.timer = self.create_timer(timer_period, self.timer_callback)
+        self.print_count: int = 0
+
+    def timer_callback(self):
+        """Method that is periodically called by the timer."""
+        #self.get_logger().info(f'Printed {self.print_count} times.')
+        self.print_count = self.print_count + 1
+        print(f"Printed {self.print_count} times.'") 
+
+
+
+def sysCall_init():
+    
+    self.ros_initialized = False
+    self.print_forever_node = None
+    try:
+        if not self.ros_initialized:
+            rclpy.init()
+            self.ros_initialized = True
+        
+        # Create node only once
+        if self.print_forever_node is None:
+            self.print_forever_node = PrintForever()
+            
+        print("ROS 2 node initialized successfully")
+        
+    except Exception as e:
+        print(f"Error initializing ROS 2: {e}")
+
+def sysCall_actuation():
+    
+    # Process ROS 2 callbacks (non-blocking)
+    if self.print_forever_node is not None:
+        rclpy.spin_once(self.print_forever_node, timeout_sec=0.0)
+       
+
+def sysCall_sensing():
+    # put your sensing code here
+    pass
+
+def sysCall_cleanup():
+    
+    # Clean up ROS 2 resources
+    if self.print_forever_node is not None:
+        self.print_forever_node.destroy_node()
+        self.print_forever_node = None
+    
+    if ros_initialized:
+        rclpy.shutdown()
+        ros_initialized = False
+        
+    print("ROS 2 cleaned up")
+```
