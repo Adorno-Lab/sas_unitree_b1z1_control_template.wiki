@@ -1,4 +1,4 @@
-## Add the following lines in COPPELIASIM_ROOT_DIR/programming/ros2_packages/sim_ros2_interface/meta/interfaces.txt
+Add the following lines in COPPELIASIM_ROOT_DIR/programming/ros2_packages/sim_ros2_interface/meta/interfaces.txt
 
 ```txt
 std_msgs/msg/MultiArrayLayout
