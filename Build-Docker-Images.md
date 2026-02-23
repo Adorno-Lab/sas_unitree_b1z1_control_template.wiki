@@ -10,3 +10,12 @@ cd ~/git/sas_unitree_b1z1_control_template/devel/minimal_example
 xhost +local:root
 docker compose up
 ```
+
+
+### Real Platform (Desktop computer 192.168.8.100)
+
+```shell
+cd ~/git/sas_unitree_b1z1_control_template/devel/control_example_real_robot_desktop_com
+xhost +local:root
+docker compose up
+```
