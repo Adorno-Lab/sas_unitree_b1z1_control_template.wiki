@@ -59,3 +59,11 @@ docker load --input  sas_unitree_b1z1_control_template.tar.gz
 ```shell
 ./run_container.sh sas_unitree_b1z1_control_template sas_unitree_b1z1_control_template
 ```
+
+
+### In the container
+
+```shell
+buildros2
+source install/setup.bash
+```
