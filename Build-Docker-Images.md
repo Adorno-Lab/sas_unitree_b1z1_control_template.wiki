@@ -21,6 +21,7 @@ docker compose up --build
 
 ```
 
+# Real Platform
 
 ### Build image on the Desktop computer 
 
@@ -41,3 +42,19 @@ docker save -o sas_unitree_b1z1_control_template.tar.gz sas_unitree_b1z1_control
 scp -r sas_unitree_b1z1_control_template.tar.gz unitree@192.168.8.170:/home/unitree/
 ```
 
+### Enter into the B1 onboard computer
+
+```shell
+ssh unitree@192.168.8.170
+```
+
+### Load the Docker image
+
+```shell
+docker load --input  sas_unitree_b1z1_control_template.tar.gz
+```
+
+### Run the container
+```shell
+./run_container.sh sas_unitree_b1z1_control_template sas_unitree_b1z1_control_template
+```
