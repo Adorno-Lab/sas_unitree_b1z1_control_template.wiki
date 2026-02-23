@@ -29,3 +29,15 @@ cd ~/git/sas_unitree_b1z1_control_template/
 docker build -f devel/sas_unitree_b1z1_control_template/Dockerfile -t sas_unitree_b1z1_control_template .
 ```
 
+### Save the image
+
+```shell
+docker save -o sas_unitree_b1z1_control_template.tar.gz sas_unitree_b1z1_control_template:latest
+```
+
+### Send the image to the White robot (192.168.8.170)
+
+```shell
+scp -r sas_unitree_b1z1_control_template.tar.gz unitree@192.168.8.170:/home/unitree/
+```
+
